@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Aether Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <svg class="brand-logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="logoGrad2" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#22d3ee" />
+              <stop offset="1" stop-color="#8b5cf6" />
+            </linearGradient>
+          </defs>
+          <rect width="40" height="40" rx="12" fill="url(#logoGrad2)" fill-opacity="0.16" stroke="url(#logoGrad2)" stroke-width="1.5"/>
+          <path d="M20 9L30 29H24.8L20 18.8L15.2 29H10L20 9Z" fill="url(#logoGrad2)"/>
+          <circle cx="20" cy="25.5" r="2.2" fill="#f8fafc"/>
+        </svg>
+        <span class="brand-name">Aether<span>.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="product.html" class="active">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeBtn" class="icon-btn" type="button" title="Toggle Theme">☀️</button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Start Project</a>
+        <button id="menuBtn" class="icon-btn mobile-only" type="button" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Digital Store</span>
+      <h1>Products & <span class="gradient-text">Templates</span></h1>
+      <p class="hero-text">Ready-to-launch websites, brand kits, and UI systems. Click any card to inspect details.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <div class="section-head">
+        <h2>All Releases</h2>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="web" type="button">Web</button>
+          <button class="filter-btn" data-filter="design" type="button">Design</button>
+          <button class="filter-btn" data-filter="ui" type="button">UI Kits</button>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="grid-3"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="index.html" class="brand"><span class="brand-name">Aether<span>.</span></span></a>
+      <p>© 2027 Aether Studio. Crafted with clean code.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="projectModal" class="modal">
+    <div class="modal-card">
+      <button id="closeModal" class="modal-close" type="button">&times;</button>
+      <span id="modalTag" class="tag"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-meta">
+        <span id="modalPrice" class="price-pill"></span>
+        <a href="contact.html" class="btn btn-primary btn-sm">Order Now</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
